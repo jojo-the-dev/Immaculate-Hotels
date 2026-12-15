@@ -1,0 +1,1598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rooms & Accommodation | Immaculate Hotels</title>
+
+    <meta name="description" content="Explore accommodation at Immaculate Platinum Luxury Resorts and Immaculate Diamond Hotels. Find a room for your next stay.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        :root {
+            --rooms-burgundy: #92101B;
+            --rooms-red: #B51220;
+            --rooms-gold: #C5A46D;
+            --rooms-ivory: #F7F4EF;
+            --rooms-dark: #252323;
+            --rooms-muted: #77716C;
+            --rooms-white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--rooms-white);
+            color: var(--rooms-dark);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .rooms-page {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .rooms-page a {
+            text-decoration: none;
+        }
+
+        .rooms-container {
+            width: min(1160px, 90%);
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+
+        .rooms-header {
+            background: #fff;
+            border-bottom: 1px solid #eee9e2;
+            position: relative;
+            z-index: 10;
+        }
+
+        .rooms-nav {
+            min-height: 88px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .rooms-brand {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .rooms-brand img {
+            width: 62px;
+            height: 62px;
+            object-fit: contain;
+        }
+
+        .rooms-brand-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 19px;
+            line-height: 1.2;
+            color: var(--rooms-dark);
+        }
+
+        .rooms-brand-text span {
+            display: block;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: var(--rooms-gold);
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+
+        .rooms-nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .rooms-nav-links a {
+            font-size: 13px;
+            color: var(--rooms-dark);
+            font-weight: 500;
+            transition: color .2s ease;
+        }
+
+        .rooms-nav-links a:hover {
+            color: var(--rooms-red);
+        }
+
+        .rooms-nav-links .rooms-nav-cta {
+            background: var(--rooms-burgundy);
+            color: #fff;
+            padding: 13px 20px;
+        }
+
+        /* HERO */
+
+        .rooms-hero {
+            min-height: 440px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, rgba(22, 15, 14, .82), rgba(22, 15, 14, .25)),
+                url('images/lounge-supplied.jpg') center/cover no-repeat;
+            color: #fff;
+        }
+
+        .rooms-hero-content {
+            max-width: 690px;
+            padding: 85px 0;
+        }
+
+        .rooms-eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--rooms-gold);
+            margin: 0 0 18px;
+        }
+
+        .rooms-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 68px);
+            font-weight: 500;
+            line-height: 1.08;
+            margin: 0 0 20px;
+        }
+
+        .rooms-hero h1 em {
+            color: var(--rooms-gold);
+            font-weight: 400;
+        }
+
+        .rooms-hero p {
+            max-width: 530px;
+            font-size: 15px;
+            line-height: 1.9;
+            color: rgba(255,255,255,.86);
+            margin: 0;
+        }
+
+        /* INTRO */
+
+        .rooms-intro {
+            text-align: center;
+            padding: 85px 0 65px;
+        }
+
+        .rooms-intro h2,
+        .hotel-section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            font-size: clamp(30px, 4vw, 43px);
+            line-height: 1.2;
+            margin: 0 0 17px;
+        }
+
+        .rooms-intro h2 em,
+        .hotel-section-heading h2 em {
+            color: var(--rooms-burgundy);
+            font-weight: 400;
+        }
+
+        .rooms-intro > p:last-child {
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--rooms-muted);
+        }
+
+        /* HOTEL COLLECTION */
+
+        .hotel-collection {
+            padding: 70px 0 85px;
+        }
+
+        .platinum-collection {
+            background: var(--rooms-ivory);
+        }
+
+        .diamond-collection {
+            background: #fff;
+        }
+
+        .hotel-section-heading {
+            margin-bottom: 40px;
+        }
+
+        .hotel-section-heading h2 {
+            margin-bottom: 12px;
+        }
+
+        .hotel-section-heading > p:last-child {
+            max-width: 650px;
+            color: var(--rooms-muted);
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .hotel-label {
+            display: inline-block;
+            font-size: 10px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--rooms-burgundy);
+            margin-bottom: 14px;
+        }
+
+        /* HOTEL FEATURE */
+
+        .hotel-feature {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 310px;
+            background: #fff;
+            margin-bottom: 45px;
+        }
+
+        .hotel-feature-image {
+            min-height: 310px;
+        }
+
+        .hotel-feature-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 310px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .hotel-feature-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 40px 45px;
+        }
+
+        .hotel-feature-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 29px;
+            font-weight: 500;
+            line-height: 1.25;
+            margin: 0 0 15px;
+        }
+
+        .hotel-feature-content p {
+            color: var(--rooms-muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0 0 23px;
+        }
+
+        /* ROOM CARDS */
+
+        .room-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .room-card {
+            background: #fff;
+            border: 1px solid #eee9e2;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,.08);
+        }
+
+        .room-card-image {
+            height: 205px;
+            overflow: hidden;
+            background: #e8e2d9;
+        }
+
+        .room-card-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform .4s ease;
+        }
+
+        .room-card:hover .room-card-image img {
+            transform: scale(1.04);
+        }
+
+        .room-card-content {
+            padding: 22px 18px 24px;
+        }
+
+        .room-hotel-tag {
+            font-size: 9px;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            color: var(--rooms-burgundy);
+            font-weight: 700;
+            margin: 0 0 10px;
+        }
+
+        .room-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            font-weight: 500;
+            margin: 0 0 17px;
+        }
+
+        .room-price {
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--rooms-burgundy);
+            margin: 0 0 6px;
+        }
+
+        .room-price-label {
+            color: var(--rooms-muted);
+            font-size: 11px;
+            margin: 0 0 13px;
+        }
+
+        .room-total {
+            font-size: 12px;
+            color: var(--rooms-dark);
+            margin: 0 0 20px;
+        }
+
+        .room-total strong {
+            font-weight: 700;
+        }
+
+        /* BUTTONS */
+
+        .rooms-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--rooms-burgundy);
+            color: #fff !important;
+            padding: 13px 20px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .5px;
+            transition: background .2s ease;
+            border: 1px solid var(--rooms-burgundy);
+            cursor: pointer;
+        }
+
+        .rooms-button:hover {
+            background: var(--rooms-red);
+            border-color: var(--rooms-red);
+        }
+
+        .rooms-button-outline {
+            background: transparent;
+            color: var(--rooms-burgundy) !important;
+        }
+
+        .rooms-button-outline:hover {
+            background: var(--rooms-burgundy);
+            color: #fff !important;
+        }
+
+        .rooms-button-gold {
+            background: var(--rooms-gold);
+            border-color: var(--rooms-gold);
+            color: #211b16 !important;
+        }
+
+        .rooms-button-gold:hover {
+            background: #b18e55;
+            border-color: #b18e55;
+        }
+
+        /* DIAMOND STOCK PLACEHOLDER */
+
+        .diamond-collection .hotel-feature {
+            background: var(--rooms-ivory);
+        }
+
+        .diamond-collection .room-card {
+            background: var(--rooms-ivory);
+        }
+
+        /* .placeholder-note {
+            background: #f2eadb;
+            border-left: 3px solid var(--rooms-gold);
+            padding: 13px 16px;
+            font-size: 11px;
+            color: #68583d;
+            line-height: 1.7;
+            margin: 0 0 30px;
+        } */
+
+        .diamond-placeholder {
+            display: inline-block;
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #8a6d3e;
+            margin-bottom: 10px;
+        }
+
+        .diamond-room-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .diamond-room-grid .room-card-image {
+            height: 230px;
+        }
+
+        .diamond-room-grid .room-card-content {
+            min-height: 190px;
+        }
+
+        .diamond-room-grid .room-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .diamond-room-grid .room-price {
+            font-size: 14px;
+        }
+
+        /* FINAL CTA */
+
+        .rooms-final-cta {
+            background: var(--rooms-burgundy);
+            color: #fff;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .rooms-final-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 500;
+            margin: 0 0 15px;
+        }
+
+        .rooms-final-cta p {
+            max-width: 590px;
+            margin: 0 auto 25px;
+            font-size: 13px;
+            line-height: 1.9;
+            color: rgba(255,255,255,.82);
+        }
+
+        /* FOOTER */
+
+        .rooms-footer {
+            background: #211e1e;
+            color: #fff;
+            padding: 35px 0;
+        }
+
+        .rooms-footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .rooms-footer p {
+            font-size: 11px;
+            color: rgba(255,255,255,.65);
+            margin: 0;
+        }
+
+        .rooms-footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .rooms-footer-links a {
+            color: #fff;
+            font-size: 11px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 900px) {
+            .room-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hotel-feature-content {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .rooms-nav {
+                min-height: 75px;
+            }
+
+            .rooms-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .rooms-brand-text {
+                font-size: 16px;
+            }
+
+            .rooms-nav-links {
+                gap: 12px;
+            }
+
+            .rooms-nav-links a {
+                font-size: 11px;
+            }
+
+            .rooms-nav-links a:not(.rooms-nav-cta) {
+                display: none;
+            }
+
+            .rooms-nav-links .rooms-nav-cta {
+                padding: 11px 13px;
+            }
+
+            .rooms-hero {
+                min-height: 370px;
+                background-position: center;
+            }
+
+            .rooms-hero-content {
+                padding: 65px 0;
+            }
+
+            .rooms-hero h1 {
+                font-size: 43px;
+            }
+
+            .rooms-hero p {
+                font-size: 13px;
+            }
+
+            .rooms-intro {
+                padding: 65px 0 50px;
+            }
+
+            .hotel-collection {
+                padding: 55px 0;
+            }
+
+            .hotel-feature {
+                grid-template-columns: 1fr;
+            }
+
+            .hotel-feature-image,
+            .hotel-feature-image img {
+                min-height: 240px;
+                height: 240px;
+            }
+
+            .hotel-feature-content {
+                padding: 28px 23px;
+            }
+
+            .hotel-feature-content h3 {
+                font-size: 25px;
+            }
+
+            .room-grid,
+            .diamond-room-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 13px;
+            }
+
+            .room-card-image,
+            .diamond-room-grid .room-card-image {
+                height: 155px;
+            }
+
+            .room-card-content {
+                padding: 16px 13px 18px;
+            }
+
+            .room-card h3 {
+                font-size: 17px;
+            }
+
+            .room-price {
+                font-size: 16px;
+            }
+
+            .room-total {
+                font-size: 10px;
+            }
+
+            .room-card .rooms-button {
+                width: 100%;
+                padding: 11px 8px;
+                font-size: 10px;
+            }
+
+            .rooms-footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .rooms-footer-links {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .room-grid,
+            .diamond-room-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .room-card-image,
+            .diamond-room-grid .room-card-image {
+                height: 210px;
+            }
+        }
+
+
+    /* =================================
+    ROOM FINDER POPUP
+    ================================= */
+
+    .rooms-nav-cta {
+        border: none;
+        cursor: pointer;
+        font-family: 'DM Sans', sans-serif;
+    }
+
+    .room-finder-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: rgba(20, 15, 15, .78);
+        padding: 20px;
+        align-items: center;
+        justify-content: center;
+        overflow-y: auto;
+    }
+
+    .room-finder-overlay.active {
+        display: flex;
+    }
+
+    .room-finder-modal {
+        position: relative;
+        background: #fff;
+        width: 100%;
+        max-width: 560px;
+        max-height: 90vh;
+        overflow-y: auto;
+        padding: 42px;
+        box-shadow: 0 20px 70px rgba(0,0,0,.25);
+    }
+
+    .room-finder-close {
+        position: absolute;
+        top: 12px;
+        right: 18px;
+        border: none;
+        background: transparent;
+        font-size: 32px;
+        color: #555;
+        cursor: pointer;
+    }
+
+    .room-finder-eyebrow {
+        color: #92101B;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin: 0 0 12px;
+    }
+
+    .room-finder-modal h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 34px;
+        font-weight: 500;
+        margin: 0 0 12px;
+    }
+
+    .room-finder-modal h2 em {
+        color: #92101B;
+    }
+
+    .room-finder-intro {
+        font-size: 13px;
+        line-height: 1.8;
+        color: #77716C;
+        margin: 0 0 25px;
+    }
+
+    .room-finder-field {
+        margin-bottom: 17px;
+    }
+
+    .room-finder-field label {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .room-finder-field input,
+    .room-finder-field select {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #ddd5cb;
+        background: #fff;
+        font-family: 'DM Sans', sans-serif;
+        font-size: 13px;
+        color: #252323;
+        outline: none;
+    }
+
+    .room-finder-field input:focus,
+    .room-finder-field select:focus {
+        border-color: #92101B;
+    }
+
+    .room-finder-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .room-finder-submit {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        background: #92101B;
+        color: #fff;
+        font-family: 'DM Sans', sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        letter-spacing: 1px;
+        cursor: pointer;
+        margin-top: 5px;
+    }
+
+    .room-finder-submit:hover {
+        background: #B51220;
+    }
+
+    .room-finder-results {
+        margin-top: 25px;
+        padding-top: 22px;
+        border-top: 1px solid #eee;
+    }
+
+    .room-finder-results h3 {
+        font-family: 'Playfair Display', serif;
+        font-size: 23px;
+        font-weight: 500;
+        margin: 0 0 12px;
+    }
+
+    .room-finder-match {
+        padding: 15px;
+        background: #F7F4EF;
+        margin-bottom: 12px;
+    }
+
+    .room-finder-match strong {
+        display: block;
+        font-family: 'Playfair Display', serif;
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+
+    .room-finder-match p {
+        font-size: 12px;
+        color: #77716C;
+        line-height: 1.7;
+        margin: 0 0 10px;
+    }
+
+    .room-finder-match a {
+        display: inline-block;
+        background: #92101B;
+        color: #fff;
+        padding: 10px 14px;
+        font-size: 10px;
+        font-weight: 700;
+    }
+
+    .room-finder-no-match {
+        font-size: 13px;
+        line-height: 1.8;
+        color: #77716C;
+    }
+
+    @media (max-width: 600px) {
+        .room-finder-modal {
+            padding: 35px 22px;
+        }
+
+        .room-finder-modal h2 {
+            font-size: 29px;
+        }
+
+        .room-finder-row {
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+    }
+
+    </style>
+</head>
+
+<body>
+
+<div class="rooms-page">
+
+    <!-- HEADER -->
+    <header class="rooms-header">
+        <div class="rooms-container rooms-nav">
+
+            <a href="index.html" class="rooms-brand">
+                <img src="images/immaculate-logo.jpg" alt="Immaculate Hospitality logo">
+
+                <div class="rooms-brand-text">
+                    Immaculate Hotels
+                    <span>Luxury. Comfort. Experience.</span>
+                </div>
+            </a>
+
+            <nav class="rooms-nav-links">
+                <a href="index.html">Home</a>
+                <a href="platinum.html">Platinum</a>
+                <a href="diamond.html">Diamond</a>
+                <a href="#platinum-rooms">Rooms</a>
+                <button type="button" class="rooms-nav-cta" id="open-room-finder">
+                    Find Your Room
+                </button>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="rooms-hero">
+        <div class="rooms-container">
+            <div class="rooms-hero-content">
+
+                <p class="rooms-eyebrow">ROOMS & ACCOMMODATION</p>
+
+                <h1>Find Your <em>Space.</em></h1>
+
+                <p>
+                    A memorable stay begins with the right space.
+                    Explore the accommodation options at Immaculate
+                    Platinum Luxury Resorts and Immaculate Diamond Hotels.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="rooms-intro">
+        <div class="rooms-container">
+
+            <p class="rooms-eyebrow">TWO DESTINATIONS. YOUR COMFORT.</p>
+
+            <h2>Choose Where You'd <em>Like to Stay.</em></h2>
+
+            <p>
+                Whether you're visiting for business, leisure or a
+                personal getaway, explore our two hospitality
+                destinations and find accommodation that suits your stay.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         IMMACULATE PLATINUM
+    =========================================== -->
+
+    <section class="hotel-collection platinum-collection" id="platinum-rooms">
+
+        <div class="rooms-container">
+
+            <div class="hotel-section-heading">
+
+                <span class="hotel-label">01 / IMMACULATE PLATINUM</span>
+
+                <h2>Immaculate Platinum <em>Luxury Resorts</em></h2>
+
+                <p>
+                    Discover the accommodation options available at
+                    Immaculate Platinum Luxury Resorts, Abuja.
+                </p>
+
+            </div>
+
+
+            <!-- PLATINUM HOTEL FEATURE -->
+
+            <div class="hotel-feature">
+
+                <div class="hotel-feature-image">
+                    <img
+                        src="images\BEDROOM LARGE VIEW.jpg"
+                        alt="Interior of Immaculate Platinum Luxury Resorts"
+                    >
+                </div>
+
+                <div class="hotel-feature-content">
+
+                    <p class="rooms-eyebrow">IMMACULATE PLATINUM</p>
+
+                    <h3>A Stay That Gives You Room to Unwind.</h3>
+
+                    <p>
+                        Explore our range of room categories and find
+                        an accommodation option that works for your stay.
+                    </p>
+
+                    <a href="platinum.html" class="rooms-button rooms-button-outline">
+                        EXPLORE PLATINUM HOTEL
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PLATINUM ROOM CARDS -->
+
+            <div class="room-grid">
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img src="images\Diplomatic.jpg"
+                             alt="Diplomatic Room at Immaculate Platinum">
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <p class="room-hotel-tag">PLATINUM COLLECTION</p>
+
+                        <h3>Diplomatic Room</h3>
+
+                        <p class="room-price">₦68,450</p>
+
+                        <p class="room-price-label">Room rate</p>
+
+                        <p class="room-total">
+                            Total amount payable:
+                            <strong>₦73,450</strong>
+                        </p>
+
+                        <a
+                            class="rooms-button"
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Diplomatic%20Room%20at%20Immaculate%20Platinum."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            ENQUIRE NOW
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img src="images\lounge-supplied.jpg"
+                             alt="Ambassadorial Room at Immaculate Platinum">
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <p class="room-hotel-tag">PLATINUM COLLECTION</p>
+
+                        <h3>Ambassadorial Room</h3>
+
+                        <p class="room-price">₦75,350</p>
+
+                        <p class="room-price-label">Room rate</p>
+
+                        <p class="room-total">
+                            Total amount payable:
+                            <strong>₦80,350</strong>
+                        </p>
+
+                        <a
+                            class="rooms-button"
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Ambassadorial%20Room%20at%20Immaculate%20Platinum."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            ENQUIRE NOW
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img src="images\Ministarial room.jpg"
+                             alt="Ministerial Room at Immaculate Platinum">
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <p class="room-hotel-tag">PLATINUM COLLECTION</p>
+
+                        <h3>Ministerial Room</h3>
+
+                        <p class="room-price">₦85,350</p>
+
+                        <p class="room-price-label">Room rate</p>
+
+                        <p class="room-total">
+                            Total amount payable:
+                            <strong>₦90,350</strong>
+                        </p>
+
+                        <a
+                            class="rooms-button"
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Ministerial%20Room%20at%20Immaculate%20Platinum."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            ENQUIRE NOW
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img src="images\Senatorial SR.jpg"
+                             alt="Senatorial Room at Immaculate Platinum">
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <p class="room-hotel-tag">PLATINUM COLLECTION</p>
+
+                        <h3>Senatorial Room</h3>
+
+                        <p class="room-price">₦95,120</p>
+
+                        <p class="room-price-label">Room rate</p>
+
+                        <p class="room-total">
+                            Total amount payable:
+                            <strong>₦100,120</strong>
+                        </p>
+
+                        <a
+                            class="rooms-button"
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Senatorial%20Room%20at%20Immaculate%20Platinum."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            ENQUIRE NOW
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         IMMACULATE DIAMOND
+    =========================================== -->
+
+    <section class="hotel-collection diamond-collection" id="diamond-rooms">
+
+        <div class="rooms-container">
+
+            <div class="hotel-section-heading">
+
+                <span class="hotel-label">02 / IMMACULATE DIAMOND</span>
+
+                <h2>Immaculate <em>Diamond Hotels</em></h2>
+
+                <p>
+                    Explore another hospitality destination under the
+                    Immaculate brand.
+                </p>
+
+            </div>
+
+
+            <!-- <p class="placeholder-note">
+                DESIGN PLACEHOLDERS: The photographs below are stock
+                images for layout purposes only. Replace them with
+                actual Immaculate Diamond room photographs before
+                publishing the website.
+            </p> -->
+
+
+            <!-- DIAMOND FEATURE -->
+
+            <div class="hotel-feature">
+
+                <div class="hotel-feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85"
+                        alt="Stock photograph of a modern hotel room"
+                    >
+                </div>
+
+                <div class="hotel-feature-content">
+
+                    <p class="rooms-eyebrow">IMMACULATE DIAMOND</p>
+
+                    <h3>Discover Your Next Stay.</h3>
+
+                    <p>
+                        Discover the accommodation experience at
+                        Immaculate Diamond Hotels. Explore the hotel
+                        and contact our team for room information.
+                    </p>
+
+                    <a href="diamond.html" class="rooms-button rooms-button-outline">
+                        EXPLORE DIAMOND HOTEL
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DIAMOND PLACEHOLDER ROOM CARDS -->
+
+            <div class="room-grid diamond-room-grid">
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
+                            alt="Stock placeholder of a hotel bedroom"
+                        >
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <span class="diamond-placeholder">Stock image placeholder</span>
+
+                        <h3>Diamond Room Category 01</h3>
+
+                        <p class="room-price">Contact for rates</p>
+
+                        <p class="room-price-label">
+                            Room category and pricing to be confirmed.
+                        </p>
+
+                        <a
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20rooms%20at%20Immaculate%20Diamond%20Hotels."
+                            target="_blank"
+                            rel="noopener"
+                            class="rooms-button rooms-button-outline"
+                        >
+                            MAKE AN ENQUIRY
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=85"
+                            alt="Stock placeholder of an elegant hotel bedroom"
+                        >
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <span class="diamond-placeholder">Stock image placeholder</span>
+
+                        <h3>Diamond Room Category 02</h3>
+
+                        <p class="room-price">Contact for rates</p>
+
+                        <p class="room-price-label">
+                            Room category and pricing to be confirmed.
+                        </p>
+
+                        <a
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20rooms%20at%20Immaculate%20Diamond%20Hotels."
+                            target="_blank"
+                            rel="noopener"
+                            class="rooms-button rooms-button-outline"
+                        >
+                            MAKE AN ENQUIRY
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <article class="room-card">
+
+                    <div class="room-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85"
+                            alt="Stock placeholder of a contemporary hotel room"
+                        >
+                    </div>
+
+                    <div class="room-card-content">
+
+                        <span class="diamond-placeholder">Stock image placeholder</span>
+
+                        <h3>Diamond Room Category 03</h3>
+
+                        <p class="room-price">Contact for rates</p>
+
+                        <p class="room-price-label">
+                            Room category and pricing to be confirmed.
+                        </p>
+
+                        <a
+                            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20rooms%20at%20Immaculate%20Diamond%20Hotels."
+                            target="_blank"
+                            rel="noopener"
+                            class="rooms-button rooms-button-outline"
+                        >
+                            MAKE AN ENQUIRY
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section class="rooms-final-cta">
+
+        <h2>Ready to Plan Your Stay?</h2>
+
+        <p>
+            Let our team help you find the right accommodation.
+            Contact us for enquiries and reservations.
+        </p>
+
+        <a
+            href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20make%20a%20room%20reservation%20enquiry."
+            target="_blank"
+            rel="noopener"
+            class="rooms-button rooms-button-gold"
+        >
+            CONTACT US ON WHATSAPP
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="rooms-footer">
+
+        <div class="rooms-container rooms-footer-inner">
+
+            <p>
+                © <span id="rooms-year"></span> Immaculate Hospitality.
+                All rights reserved.
+            </p>
+
+            <div class="rooms-footer-links">
+                <a href="index.html">Home</a>
+                <a href="platinum.html">Platinum</a>
+                <a href="diamond.html">Diamond</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</div>
+
+<!-- ROOM FINDER POPUP -->
+<div class="room-finder-overlay" id="room-finder-overlay">
+
+    <div class="room-finder-modal">
+
+        <button type="button" class="room-finder-close" id="close-room-finder" aria-label="Close">
+            &times;
+        </button>
+
+        <p class="room-finder-eyebrow">YOUR NEXT STAY</p>
+
+        <h2>Let's Find Your <em>Room.</em></h2>
+
+        <p class="room-finder-intro">
+            Tell us what you're looking for and we'll help you find
+            an accommodation option that suits your needs and budget.
+        </p>
+
+        <form id="room-finder-form">
+
+            <div class="room-finder-field">
+                <label for="finder-hotel">Which hotel interests you?</label>
+                <select id="finder-hotel" required>
+                    <option value="">Select a hotel</option>
+                    <option value="platinum">Immaculate Platinum</option>
+                    <option value="diamond">Immaculate Diamond</option>
+                    <option value="either">Either hotel</option>
+                </select>
+            </div>
+
+            <div class="room-finder-field">
+                <label for="finder-budget">What's your budget per night?</label>
+                <input
+                    type="number"
+                    id="finder-budget"
+                    min="1"
+                    placeholder="e.g. 80000"
+                    required
+                >
+            </div>
+
+            <div class="room-finder-field">
+                <label for="finder-purpose">What's the purpose of your stay?</label>
+                <select id="finder-purpose" required>
+                    <option value="">Choose one</option>
+                    <option>Business</option>
+                    <option>Leisure / Vacation</option>
+                    <option>Family stay</option>
+                    <option>Personal getaway</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="room-finder-row">
+
+                <div class="room-finder-field">
+                    <label for="finder-checkin">Check-in date</label>
+                    <input type="date" id="finder-checkin" required>
+                </div>
+
+                <div class="room-finder-field">
+                    <label for="finder-guests">Number of guests</label>
+                    <select id="finder-guests" required>
+                        <option value="">Guests</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5 or more</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="room-finder-field">
+                <label for="finder-name">Your name</label>
+                <input type="text" id="finder-name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="room-finder-field">
+                <label for="finder-phone">WhatsApp number</label>
+                <input type="tel" id="finder-phone" placeholder="e.g. 08012345678" required>
+            </div>
+
+            <button type="submit" class="room-finder-submit">
+                FIND MY ROOM
+            </button>
+
+        </form>
+
+        <div id="room-finder-results" class="room-finder-results" hidden></div>
+
+    </div>
+
+</div>
+
+<script>
+    // Footer year
+    document.getElementById("rooms-year").textContent =
+        new Date().getFullYear();
+
+    // ROOM FINDER POPUP
+    const finderOverlay = document.getElementById("room-finder-overlay");
+    const openFinder = document.getElementById("open-room-finder");
+    const closeFinder = document.getElementById("close-room-finder");
+    const finderForm = document.getElementById("room-finder-form");
+    const finderResults = document.getElementById("room-finder-results");
+
+    openFinder.addEventListener("click", () => {
+        finderOverlay.classList.add("active");
+        document.body.style.overflow = "hidden";
+    });
+
+    function closeRoomFinder() {
+        finderOverlay.classList.remove("active");
+        document.body.style.overflow = "";
+    }
+
+    closeFinder.addEventListener("click", closeRoomFinder);
+
+    finderOverlay.addEventListener("click", (event) => {
+        if (event.target === finderOverlay) {
+            closeRoomFinder();
+        }
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            closeRoomFinder();
+        }
+    });
+
+    // CONFIRMED PLATINUM ROOM RATES
+    const platinumRooms = [
+        {
+            name: "Diplomatic Room",
+            rate: 68450,
+            total: 73450
+        },
+        {
+            name: "Ambassadorial Room",
+            rate: 75350,
+            total: 80350
+        },
+        {
+            name: "Ministerial Room",
+            rate: 85350,
+            total: 90350
+        },
+        {
+            name: "Senatorial Room",
+            rate: 95120,
+            total: 100120
+        }
+    ];
+
+    function formatNaira(amount) {
+        return "₦" + amount.toLocaleString("en-NG");
+    }
+
+    finderForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const hotel = document.getElementById("finder-hotel").value;
+        const budget = Number(document.getElementById("finder-budget").value);
+        const purpose = document.getElementById("finder-purpose").value;
+        const checkin = document.getElementById("finder-checkin").value;
+        const guests = document.getElementById("finder-guests").value;
+        const name = document.getElementById("finder-name").value.trim();
+        const phone = document.getElementById("finder-phone").value.trim();
+
+        const messageDetails =
+            `Hello, my name is ${name}. I would like to enquire about accommodation.
+
+Hotel preference: ${hotel === "either" ? "Either hotel" : hotel === "platinum" ? "Immaculate Platinum" : "Immaculate Diamond"}
+Budget per night: ${formatNaira(budget)}
+Purpose of stay: ${purpose}
+Check-in date: ${checkin}
+Number of guests: ${guests}
+My WhatsApp number: ${phone}`;
+
+        const whatsappLink =
+            "https://wa.me/2348032036061?text=" +
+            encodeURIComponent(messageDetails);
+
+        let resultHTML = `
+            <h3>Your Room Suggestions</h3>
+        `;
+
+        if (hotel === "platinum" || hotel === "either") {
+
+            const matches = platinumRooms.filter(room => room.total <= budget);
+
+            if (matches.length > 0) {
+
+                resultHTML += `
+                    <p class="room-finder-no-match">
+                        Based on your budget, these Platinum rooms
+                        have total amounts payable within your range:
+                    </p>
+                `;
+
+                matches.forEach(room => {
+                    resultHTML += `
+                        <div class="room-finder-match">
+                            <strong>${room.name}</strong>
+                            <p>
+                                Room rate: ${formatNaira(room.rate)}<br>
+                                Total amount payable: ${formatNaira(room.total)}
+                            </p>
+                            <a href="${whatsappLink}" target="_blank" rel="noopener">
+                                ENQUIRE ABOUT THIS ROOM
+                            </a>
+                        </div>
+                    `;
+                });
+
+            } else {
+                resultHTML += `
+                    <p class="room-finder-no-match">
+                        No Platinum room rate currently falls within
+                        your stated budget. You can still contact our
+                        team to discuss your options.
+                    </p>
+                `;
+            }
+        }
+
+        if (hotel === "diamond" || hotel === "either") {
+
+            resultHTML += `
+                <div class="room-finder-match">
+                    <strong>Immaculate Diamond Hotels</strong>
+                    <p>
+                        Contact our team to discuss available room
+                        categories and rates at Diamond.
+                    </p>
+                    <a href="${whatsappLink}" target="_blank" rel="noopener">
+                        ENQUIRE ABOUT DIAMOND
+                    </a>
+                </div>
+            `;
+        }
+
+        resultHTML += `
+            <p class="room-finder-no-match">
+                These are suggestions based on the information
+                currently available. Room availability and final
+                booking details must be confirmed by the hotel.
+            </p>
+        `;
+
+        finderResults.innerHTML = resultHTML;
+        finderResults.hidden = false;
+
+        finderResults.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    });
+</script>
+
+</body>
+</html>
