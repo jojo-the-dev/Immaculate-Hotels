@@ -1,0 +1,1165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Immaculate Platinum Luxury Resorts | Abuja</title>
+
+    <meta name="description" content="Discover Immaculate Platinum Luxury Resorts in Abuja. Explore our rooms, facilities, swimming pool, gym, dining and event venues.">
+
+    <!-- Shared website stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Platinum-specific styling -->
+    <style>
+        :root {
+            --platinum-red: #92101B;
+            --platinum-dark: #251D1D;
+            --platinum-gold: #C5A46D;
+            --platinum-cream: #F7F4EF;
+            --platinum-white: #FFFFFF;
+            --platinum-text: #383333;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'DM Sans', sans-serif;
+            color: var(--platinum-text);
+            background: var(--platinum-white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .platinum-container {
+            width: min(1160px, 90%);
+            margin: auto;
+        }
+
+        .platinum-section {
+            padding: 85px 0;
+        }
+
+        .platinum-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .platinum-heading span {
+            color: var(--platinum-red);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .platinum-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            margin: 12px 0;
+            color: var(--platinum-dark);
+        }
+
+        .platinum-heading p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #777;
+        }
+
+        .platinum-button {
+            display: inline-block;
+            padding: 15px 25px;
+            background: var(--platinum-red);
+            color: white;
+            border-radius: 3px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .platinum-button:hover {
+            background: var(--platinum-dark);
+            transform: translateY(-2px);
+        }
+
+        .platinum-button.gold {
+            background: var(--platinum-gold);
+            color: var(--platinum-dark);
+        }
+
+        /* HEADER */
+
+        .platinum-header {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .platinum-header-inner {
+            min-height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .platinum-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .platinum-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .platinum-brand-text strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            color: var(--platinum-red);
+            font-size: 17px;
+        }
+
+        .platinum-brand-text small {
+            display: block;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #777;
+            margin-top: 4px;
+        }
+
+        .platinum-navigation {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+
+        .platinum-navigation a {
+            font-size: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .platinum-navigation a:hover {
+            color: var(--platinum-red);
+        }
+
+        .platinum-navigation .nav-book {
+            background: var(--platinum-red);
+            color: white;
+            padding: 13px 18px;
+        }
+
+        .platinum-menu-toggle {
+            display: none;
+            border: none;
+            background: none;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .platinum-hero {
+            min-height: 620px;
+            background:
+                linear-gradient(rgba(25, 12, 13, 0.60), rgba(25, 12, 13, 0.55)),
+                url("images/lounge-supplied.jpg") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .platinum-hero-content {
+            max-width: 750px;
+            padding: 100px 0;
+        }
+
+        .platinum-hero-content span {
+            color: #E5C58F;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .platinum-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.13;
+            margin: 20px 0;
+        }
+
+        .platinum-hero p {
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 580px;
+            color: #F1EAEA;
+            margin-bottom: 30px;
+        }
+
+        .platinum-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        /* INTRODUCTION */
+
+        .platinum-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .platinum-intro img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+        }
+
+        .platinum-intro h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: var(--platinum-dark);
+        }
+
+        .platinum-intro p {
+            line-height: 1.9;
+            color: #777;
+            font-size: 15px;
+        }
+
+        /* ROOM CATALOGUE */
+
+        .platinum-rooms {
+            background: var(--platinum-cream);
+        }
+
+        .platinum-room-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .platinum-room-card {
+            background: white;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        .platinum-room-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .platinum-room-content {
+            padding: 25px;
+        }
+
+        .platinum-room-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            margin: 0 0 18px;
+            color: var(--platinum-dark);
+        }
+
+        .platinum-price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 13px;
+        }
+
+        .platinum-price-row strong {
+            color: var(--platinum-red);
+            font-size: 16px;
+        }
+
+        .platinum-total {
+            margin: 15px 0 20px;
+            background: #F8F3EB;
+            padding: 14px;
+            border-left: 3px solid var(--platinum-gold);
+        }
+
+        .platinum-total small {
+            display: block;
+            color: #777;
+            margin-bottom: 5px;
+        }
+
+        .platinum-total strong {
+            font-size: 22px;
+            color: var(--platinum-red);
+        }
+
+        .platinum-room-card .platinum-button {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* FACILITIES */
+
+        .platinum-facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .platinum-facility-card {
+            position: relative;
+            overflow: hidden;
+            min-height: 310px;
+            color: white;
+        }
+
+        .platinum-facility-card img {
+            width: 100%;
+            height: 310px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .platinum-facility-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .platinum-facility-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.85));
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 25px;
+        }
+
+        .platinum-facility-overlay h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin: 0 0 8px;
+        }
+
+        .platinum-free-label {
+            display: inline-block;
+            background: var(--platinum-gold);
+            color: var(--platinum-dark);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 7px 12px;
+            width: fit-content;
+        }
+
+        /* VENUES */
+
+        .platinum-venues {
+            background: var(--platinum-cream);
+        }
+
+        .platinum-venue-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .platinum-venue-card {
+            background: white;
+            padding: 28px;
+            border-bottom: 3px solid var(--platinum-gold);
+        }
+
+        .platinum-venue-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin: 0 0 12px;
+        }
+
+        .platinum-venue-card p {
+            font-size: 13px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+        .platinum-venue-price {
+            font-size: 23px;
+            font-weight: 700;
+            color: var(--platinum-red);
+            margin: 18px 0;
+        }
+
+        /* GALLERY */
+
+        .platinum-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .platinum-gallery-grid img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        /* CONTACT */
+
+        .platinum-contact {
+            background: var(--platinum-dark);
+            color: white;
+            text-align: center;
+        }
+
+        .platinum-contact h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+        }
+
+        .platinum-contact p {
+            color: #DDD;
+            line-height: 1.8;
+        }
+
+        .platinum-contact-details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin: 35px 0;
+        }
+
+        .platinum-contact-details div {
+            min-width: 180px;
+        }
+
+        .platinum-contact-details strong {
+            display: block;
+            color: var(--platinum-gold);
+            margin-bottom: 8px;
+        }
+
+        /* FOOTER */
+
+        .platinum-footer {
+            background: #171313;
+            color: #CCC;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .platinum-footer a {
+            color: var(--platinum-gold);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 900px) {
+            .platinum-navigation {
+                gap: 13px;
+            }
+
+            .platinum-navigation a {
+                font-size: 11px;
+            }
+
+            .platinum-brand-text strong {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .platinum-header-inner {
+                min-height: 75px;
+            }
+
+            .platinum-menu-toggle {
+                display: block;
+            }
+
+            .platinum-navigation {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 5%;
+                box-shadow: 0 10px 15px rgba(0,0,0,0.08);
+            }
+
+            .platinum-navigation.active {
+                display: flex;
+            }
+
+            .platinum-navigation a {
+                padding: 12px 0;
+                font-size: 13px;
+            }
+
+            .platinum-navigation .nav-book {
+                text-align: center;
+                padding: 14px;
+            }
+
+            .platinum-hero {
+                min-height: 540px;
+            }
+
+            .platinum-intro {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .platinum-intro img {
+                height: 300px;
+            }
+
+            .platinum-room-grid,
+            .platinum-facilities-grid,
+            .platinum-venue-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .platinum-gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .platinum-section {
+                padding: 65px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .platinum-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .platinum-brand-text strong {
+                font-size: 12px;
+            }
+
+            .platinum-brand-text small {
+                font-size: 8px;
+            }
+
+            .platinum-hero h1 {
+                font-size: 42px;
+            }
+
+            .platinum-hero p {
+                font-size: 14px;
+            }
+
+            .platinum-gallery-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .platinum-gallery-grid img {
+                height: 150px;
+            }
+
+            .platinum-contact-details {
+                gap: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="platinum-header">
+        <div class="platinum-container platinum-header-inner">
+
+            <a href="platinum.html" class="platinum-brand">
+                <img src="images/immaculate-logo.jpg"
+                     alt="Immaculate Platinum Logo">
+
+                <div class="platinum-brand-text">
+                    <strong>IMMACULATE PLATINUM</strong>
+                    <small>LUXURY RESORTS · ABUJA</small>
+                </div>
+            </a>
+
+            <button class="platinum-menu-toggle"
+                    id="platinum-menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="platinum-navigation" id="platinum-navigation">
+                <a href="index.html">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#venues">Dining & Events</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <a href="#rooms" class="nav-book">Book a Stay</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="platinum-hero">
+        <div class="platinum-container">
+            <div class="platinum-hero-content">
+
+                <span>Welcome to Immaculate Platinum</span>
+
+                <h1>Your Private Escape in the Heart of Abuja.</h1>
+
+                <p>
+                    Discover a welcoming hospitality experience with
+                    comfortable accommodation, leisure facilities,
+                    dining and event spaces at Immaculate Platinum
+                    Luxury Resorts.
+                </p>
+
+                <div class="platinum-hero-actions">
+                    <a href="#rooms" class="platinum-button gold">
+                        EXPLORE OUR ROOMS
+                    </a>
+
+                    <a href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Immaculate%20Platinum."
+                       class="platinum-button">
+                        MAKE AN ENQUIRY
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="platinum-section" id="about">
+        <div class="platinum-container platinum-intro">
+
+            <div>
+                <!-- Replace this with an actual hotel photograph -->
+                <img src="images\OUTSIDE VIEW W CARS.jpg"
+                     alt="Immaculate Platinum lounge">
+
+            </div>
+
+            <div>
+                <div class="platinum-heading" style="text-align:left; margin-bottom:20px;">
+                    <span>Discover Platinum</span>
+                    <h2>Hospitality Designed Around You.</h2>
+                </div>
+
+                <p>
+                    Welcome to Immaculate Platinum Luxury Resorts,
+                    a hospitality destination in Abuja created for
+                    guests who value comfort, privacy and a welcoming
+                    atmosphere.
+                </p>
+
+                <p>
+                    Whether you are visiting for business, leisure,
+                    family time or an event, discover accommodation
+                    and facilities designed to make your experience
+                    more enjoyable.
+                </p>
+
+                <a href="#facilities" class="platinum-button">
+                    EXPLORE OUR FACILITIES
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ROOMS SECTION -->
+    <section class="platinum-section platinum-rooms" id="rooms">
+        <div class="platinum-container">
+
+            <div class="platinum-heading">
+                <span>Accommodation</span>
+                <h2>Find Your Perfect Room</h2>
+                <p>
+                    Explore our accommodation options and choose
+                    the room that suits your stay.
+                </p>
+            </div>
+
+            <div class="platinum-room-grid">
+
+                <!-- DIPLOMATIC ROOM -->
+                <article class="platinum-room-card">
+
+                    <!-- Replace with actual Diplomatic Room photograph -->
+                    <img src="images\Diplomatic.jpg"
+                         alt="Diplomatic Room">
+
+                    <div class="platinum-room-content">
+
+                        <h3>Diplomatic Room</h3>
+
+                        <div class="platinum-price-row">
+                            <span>Room rate</span>
+                            <strong>₦68,450</strong>
+                        </div>
+
+                        <div class="platinum-total">
+                            <small>Total amount payable</small>
+                            <strong>₦73,450</strong>
+                        </div>
+
+                        <a class="platinum-button"
+                           href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Diplomatic%20Room%20at%20Immaculate%20Platinum.">
+                            ENQUIRE ABOUT THIS ROOM
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- AMBASSADORIAL ROOM -->
+                <article class="platinum-room-card">
+
+                    <!-- Replace with actual Ambassadorial Room photograph -->
+                    <img src="images\BEDROOM VIEW.jpg"
+                         alt="Ambassadorial Room">
+
+                    <div class="platinum-room-content">
+
+                        <h3>Ambassadorial Room</h3>
+
+                        <div class="platinum-price-row">
+                            <span>Room rate</span>
+                            <strong>₦75,350</strong>
+                        </div>
+
+                        <div class="platinum-total">
+                            <small>Total amount payable</small>
+                            <strong>₦80,350</strong>
+                        </div>
+
+                        <a class="platinum-button"
+                           href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Ambassadorial%20Room%20at%20Immaculate%20Platinum.">
+                            ENQUIRE ABOUT THIS ROOM
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- MINISTERIAL ROOM -->
+                <article class="platinum-room-card">
+
+                    <!-- Replace with actual Ministerial Room photograph -->
+                    <img src="images\Ministarial room.jpg"
+                         alt="Ministerial Room">
+
+                    <div class="platinum-room-content">
+
+                        <h3>Ministerial Room</h3>
+
+                        <div class="platinum-price-row">
+                            <span>Room rate</span>
+                            <strong>₦85,350</strong>
+                        </div>
+
+                        <div class="platinum-total">
+                            <small>Total amount payable</small>
+                            <strong>₦90,350</strong>
+                        </div>
+
+                        <a class="platinum-button"
+                           href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Ministerial%20Room%20at%20Immaculate%20Platinum.">
+                            ENQUIRE ABOUT THIS ROOM
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- SENATORIAL ROOM -->
+                <article class="platinum-room-card">
+
+                    <!-- Replace with actual Senatorial Room photograph -->
+                    <img src="images\Senatorial SR.jpg"
+                         alt="Senatorial Room">
+
+                    <div class="platinum-room-content">
+
+                        <h3>Senatorial Room</h3>
+
+                        <div class="platinum-price-row">
+                            <span>Room rate</span>
+                            <strong>₦95,120</strong>
+                        </div>
+
+                        <div class="platinum-total">
+                            <small>Total amount payable</small>
+                            <strong>₦100,120</strong>
+                        </div>
+
+                        <a class="platinum-button"
+                           href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Senatorial%20Room%20at%20Immaculate%20Platinum.">
+                            ENQUIRE ABOUT THIS ROOM
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+            <p style="text-align:center; color:#777; font-size:12px; margin-top:30px;">
+                Rates are subject to confirmation by the hotel.
+                Please contact us for current availability and booking details.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- FACILITIES SECTION -->
+    <section class="platinum-section" id="facilities">
+        <div class="platinum-container">
+
+            <div class="platinum-heading">
+                <span>Enjoy Your Stay</span>
+                <h2>More Ways to Enjoy Your Stay</h2>
+                <p>
+                    Make time for relaxation, recreation and wellness
+                    during your visit.
+                </p>
+            </div>
+
+            <div class="platinum-facilities-grid">
+
+                <article class="platinum-facility-card">
+
+                    <!-- Replace with actual swimming pool photograph -->
+                    <img src="images\platinum pool.jpg"
+                         alt="Immaculate Platinum swimming pool">
+
+                    <div class="platinum-facility-overlay">
+                        <span class="platinum-free-label">
+                            COMPLIMENTARY USE
+                        </span>
+                        <h3>Swimming Pool</h3>
+                        <p>
+                            Enjoy access to our swimming pool
+                            at no additional usage charge.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="platinum-facility-card">
+
+                    <!-- Replace with actual gym photograph -->
+                    <img src="images\diamond gym 2.jpg"
+                         alt="Immaculate Platinum gym">
+
+                    <div class="platinum-facility-overlay">
+                        <span class="platinum-free-label">
+                            COMPLIMENTARY USE
+                        </span>
+                        <h3>Fitness Centre</h3>
+                        <p>
+                            Keep up with your fitness routine
+                            with complimentary gym access.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p style="text-align:center; font-size:12px; color:#777; margin-top:20px;">
+                Complimentary use is subject to the hotel's
+                applicable access arrangements.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- VENUES AND EVENTS -->
+    <section class="platinum-section platinum-venues" id="venues">
+        <div class="platinum-container">
+
+            <div class="platinum-heading">
+                <span>Events & Dining</span>
+                <h2>Spaces for Memorable Experiences</h2>
+                <p>
+                    Explore our event and dining venues.
+                    Contact our team for availability and hire arrangements.
+                </p>
+            </div>
+
+            <div class="platinum-venue-grid">
+
+                <article class="platinum-venue-card">
+                    <img src="images\hall 2.jpg"
+                         alt="Diplomatic Room">
+                    <h3>Albinus Hall</h3>
+                    <p>
+                        An event venue available for hire.
+                        Contact us to discuss your event requirements.
+                    </p>
+                    <div class="platinum-venue-price">₦620,000</div>
+                    <small>Venue hire price</small>
+                    <br><br>
+                    <a class="platinum-button"
+                       href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20hiring%20Albinus%20Hall.">
+                        ENQUIRE ABOUT HIRE
+                    </a>
+                </article>
+
+
+                <article class="platinum-venue-card">
+                    <img src="images\hall 1.jpg"
+                         alt="Diplomatic Room">
+                    <h3>Adrian Hall</h3>
+                    <p>
+                        A venue available for events and gatherings.
+                        Contact us to discuss your requirements.
+                    </p>
+                    <div class="platinum-venue-price">₦620,000</div>
+                    <small>Venue hire price</small>
+                    <br><br>
+                    <a class="platinum-button"
+                       href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20hiring%20Adrian%20Hall.">
+                        ENQUIRE ABOUT HIRE
+                    </a>
+                </article>
+
+
+                <article class="platinum-venue-card">
+                    <img src="images\DINNING.webp"
+                         alt="Diplomatic Room">
+                    <h3>John Paul Restaurant</h3>
+                    <p>
+                        Discover our restaurant and dining space.
+                        Contact us for venue hire enquiries.
+                    </p>
+                    <div class="platinum-venue-price">₦500,000</div>
+                    <small>Venue hire price</small>
+                    <br><br>
+                    <a class="platinum-button"
+                       href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20hiring%20John%20Paul%20Restaurant.">
+                        ENQUIRE ABOUT HIRE
+                    </a>
+                </article>
+
+
+                <article class="platinum-venue-card">
+                    <img src="images\pool bar.jpeg"
+                         alt="Pool Bar">
+                    <h3>Pool Bar Area</h3>
+                    <p>
+                        A leisure and hospitality space available
+                        for hire. Contact us for details.
+                    </p>
+                    <div class="platinum-venue-price">₦450,000</div>
+                    <small>Venue hire price</small>
+                    <br><br>
+                    <a class="platinum-button"
+                       href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20hiring%20the%20Pool%20Bar%20Area.">
+                        ENQUIRE ABOUT HIRE
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="platinum-section" id="gallery">
+        <div class="platinum-container">
+
+            <div class="platinum-heading">
+                <span>Our Property</span>
+                <h2>Explore Immaculate Platinum</h2>
+                <p>
+                    Take a closer look at our accommodation
+                    and hospitality spaces.
+                </p>
+            </div>
+
+            <div class="platinum-gallery-grid">
+
+                <!-- Replace with actual hotel photographs -->
+                <img src="images\Gemini_Generated_Image_mfoc6jmfoc6jmfoc.jpg"
+                     alt="Hotel room">
+
+                <img src="images/lounge-supplied.jpg"
+                     alt="Hotel lounge">
+
+                <img src="images\Ministarial room.jpg"
+                     alt="Hotel accommodation">
+
+                <img src="images\DINNING.webp"
+                     alt="Hotel interior">
+
+                <img src="images\family size.jpg"
+                     alt="Guest room">
+
+                <img src="images\diamond swimming pool.jpg"
+                     alt="Hotel reception and lounge">
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="platinum-section platinum-contact" id="contact">
+        <div class="platinum-container">
+
+            <span style="color:#C5A46D; letter-spacing:3px; font-size:12px;">
+                WE WOULD LOVE TO HEAR FROM YOU
+            </span>
+
+            <h2>Plan Your Next Stay With Us.</h2>
+
+            <p>
+                Whether you are making a room reservation,
+                planning an event or simply making an enquiry,
+                our team is ready to assist.
+            </p>
+
+            <div class="platinum-contact-details">
+
+                <div>
+                    <strong>CALL US</strong>
+                    <a href="tel:08032036061">08032036061</a>
+                </div>
+
+                <div>
+                    <strong>WHATSAPP</strong>
+                    <a href="https://wa.me/2348032036061">
+                        Chat with us
+                    </a>
+                </div>
+
+                <div>
+                    <strong>LOCATION</strong>
+                    <span>No. 24, Lobito Crescent, Wuse 2, Abuja, Nigeria</span>
+                </div>
+
+            </div>
+
+            <a href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Immaculate%20Platinum."
+               class="platinum-button gold">
+                CONTACT OUR TEAM
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="platinum-footer">
+        <div class="platinum-container">
+
+            <p>
+                © <span id="platinum-year"></span>
+                Immaculate Platinum Luxury Resorts.
+                All Rights Reserved.
+            </p>
+
+            <p>
+                <a href="index.html">Back to Immaculate Hospitality</a>
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- PAGE JAVASCRIPT -->
+    <script>
+        // Mobile navigation
+        const platinumMenuButton =
+            document.getElementById("platinum-menu-toggle");
+
+        const platinumNavigation =
+            document.getElementById("platinum-navigation");
+
+        platinumMenuButton.addEventListener("click", function () {
+            const isOpen =
+                platinumNavigation.classList.toggle("active");
+
+            platinumMenuButton.textContent = isOpen ? "✕" : "☰";
+
+            platinumMenuButton.setAttribute(
+                "aria-expanded",
+                isOpen
+            );
+
+            platinumMenuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+        });
+
+        // Close mobile menu after clicking a link
+        platinumNavigation.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", function () {
+                platinumNavigation.classList.remove("active");
+                platinumMenuButton.textContent = "☰";
+                platinumMenuButton.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        // Automatically update copyright year
+        document.getElementById("platinum-year").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <!-- Shared JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
