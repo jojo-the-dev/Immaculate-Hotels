@@ -1,0 +1,988 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Immaculate Diamond | Immaculate Hotels</title>
+        <meta name="description" content="Discover Immaculate Diamond, a welcoming hospitality experience by Immaculate Hotels in Abuja.">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+        <style>
+            :root {
+                --diamond-red: #92101B;
+                --diamond-dark: #251D1D;
+                --diamond-gold: #C5A46D;
+                --diamond-cream: #F7F4EF;
+                --diamond-white: #FFFFFF;
+                --diamond-text: #383333;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 90px;
+            }
+
+            body {
+                font-family: 'DM Sans', sans-serif;
+                color: var(--diamond-text);
+                background: var(--diamond-white);
+                line-height: 1.7;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+
+            img {
+                display: block;
+                width: 100%;
+                object-fit: cover;
+            }
+
+            .diamond-container {
+                width: min(1180px, 90%);
+                margin: auto;
+            }
+
+            .diamond-section {
+                padding: 95px 0;
+            }
+
+            .diamond-eyebrow {
+                color: var(--diamond-red);
+                text-transform: uppercase;
+                letter-spacing: 3px;
+                font-size: 12px;
+                font-weight: 700;
+                margin-bottom: 15px;
+            }
+
+            .diamond-heading {
+                font-family: 'Playfair Display', serif;
+                color: var(--diamond-dark);
+                font-size: clamp(32px, 4vw, 48px);
+                line-height: 1.2;
+                font-weight: 500;
+                margin-bottom: 20px;
+            }
+
+            .diamond-description {
+                color: #716969;
+                max-width: 650px;
+                font-size: 15px;
+            }
+
+            .diamond-btn {
+                display: inline-block;
+                background: var(--diamond-red);
+                color: white;
+                padding: 14px 28px;
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                transition: .3s ease;
+                border: 1px solid var(--diamond-red);
+            }
+
+            .diamond-btn:hover {
+                background: var(--diamond-dark);
+                border-color: var(--diamond-dark);
+                transform: translateY(-2px);
+            }
+
+            /* HEADER */
+
+            .diamond-header {
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                background: rgba(255,255,255,.97);
+                box-shadow: 0 3px 20px rgba(0,0,0,.06);
+            }
+
+            .diamond-header-inner {
+                min-height: 86px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 25px;
+            }
+
+            .diamond-logo img {
+                width: 65px;
+                height: 65px;
+                object-fit: contain;
+            }
+
+            .diamond-navigation {
+                display: flex;
+                align-items: center;
+                gap: 28px;
+            }
+
+            .diamond-navigation a {
+                font-size: 13px;
+                font-weight: 600;
+                color: var(--diamond-dark);
+                transition: .3s;
+            }
+
+            .diamond-navigation a:hover {
+                color: var(--diamond-red);
+            }
+
+            .diamond-navigation .diamond-nav-cta {
+                background: var(--diamond-red);
+                color: white;
+                padding: 12px 20px;
+            }
+
+            .diamond-menu-toggle {
+                display: none;
+                background: none;
+                border: none;
+                font-size: 28px;
+                color: var(--diamond-dark);
+                cursor: pointer;
+            }
+
+            /* HERO */
+
+            .diamond-hero {
+                min-height: 680px;
+                position: relative;
+                display: flex;
+                align-items: center;
+                background:
+                    linear-gradient(90deg, rgba(25,15,15,.82), rgba(25,15,15,.25)),
+                    url('images/diamond-hero.jpg') center/cover no-repeat;
+                color: white;
+            }
+
+            .diamond-hero-content {
+                max-width: 720px;
+                padding: 100px 0;
+            }
+
+            .diamond-hero .diamond-eyebrow {
+                color: var(--diamond-gold);
+            }
+
+            .diamond-hero h1 {
+                font-family: 'Playfair Display', serif;
+                font-size: clamp(48px, 7vw, 82px);
+                line-height: 1.08;
+                font-weight: 500;
+                margin-bottom: 25px;
+            }
+
+            .diamond-hero p {
+                max-width: 540px;
+                color: rgba(255,255,255,.9);
+                font-size: 17px;
+                margin-bottom: 35px;
+            }
+
+            .diamond-hero .diamond-btn {
+                background: var(--diamond-gold);
+                border-color: var(--diamond-gold);
+                color: var(--diamond-dark);
+            }
+
+            .diamond-hero .diamond-btn:hover {
+                background: white;
+                border-color: white;
+            }
+
+            /* INTRODUCTION */
+
+            .diamond-intro-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 65px;
+                align-items: center;
+            }
+
+            .diamond-intro-image {
+                height: 510px;
+                position: relative;
+            }
+
+            .diamond-intro-image img {
+                height: 100%;
+            }
+
+            .diamond-intro-image::after {
+                content: "";
+                position: absolute;
+                right: -15px;
+                bottom: -15px;
+                width: 45%;
+                height: 45%;
+                border-right: 5px solid var(--diamond-gold);
+                border-bottom: 5px solid var(--diamond-gold);
+                pointer-events: none;
+            }
+
+            .diamond-intro-content {
+                padding: 20px 0;
+            }
+
+            .diamond-intro-content p {
+                margin-bottom: 18px;
+                color: #716969;
+                font-size: 15px;
+            }
+
+            /* ACCOMMODATION */
+
+            .diamond-rooms {
+                background: var(--diamond-cream);
+            }
+
+            .diamond-section-heading {
+                text-align: center;
+                margin: 0 auto 48px;
+            }
+
+            .diamond-section-heading .diamond-description {
+                margin: auto;
+            }
+
+            .diamond-room-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+            }
+
+            .diamond-room-card {
+                background: white;
+                overflow: hidden;
+                box-shadow: 0 8px 25px rgba(0,0,0,.05);
+            }
+
+            .diamond-room-card img {
+                height: 260px;
+                transition: transform .5s;
+            }
+
+            .diamond-room-card:hover img {
+                transform: scale(1.04);
+            }
+
+            .diamond-room-image {
+                overflow: hidden;
+            }
+
+            .diamond-room-content {
+                padding: 25px;
+            }
+
+            .diamond-room-content h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: 23px;
+                color: var(--diamond-dark);
+                margin-bottom: 10px;
+            }
+
+            .diamond-room-content p {
+                font-size: 14px;
+                color: #716969;
+            }
+
+            /* FACILITIES */
+
+            .diamond-facilities-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+                margin-top: 45px;
+            }
+
+            .diamond-facility-card {
+                position: relative;
+                height: 330px;
+                overflow: hidden;
+                background: var(--diamond-dark);
+            }
+
+            .diamond-facility-card img {
+                height: 100%;
+                transition: transform .5s;
+            }
+
+            .diamond-facility-card:hover img {
+                transform: scale(1.07);
+            }
+
+            .diamond-facility-card::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(transparent 35%, rgba(0,0,0,.8));
+            }
+
+            .diamond-facility-title {
+                position: absolute;
+                z-index: 2;
+                bottom: 25px;
+                left: 25px;
+                right: 20px;
+                color: white;
+                font-family: 'Playfair Display', serif;
+                font-size: 25px;
+            }
+
+            /* EXPERIENCES / EVENTS */
+
+            .diamond-experience {
+                background: var(--diamond-dark);
+                color: white;
+            }
+
+            .diamond-experience-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+                gap: 60px;
+            }
+
+            .diamond-experience-image {
+                height: 460px;
+            }
+
+            .diamond-experience-image img {
+                height: 100%;
+            }
+
+            .diamond-experience .diamond-heading {
+                color: white;
+            }
+
+            .diamond-experience .diamond-description {
+                color: #d4cccc;
+                margin-bottom: 28px;
+            }
+
+            .diamond-experience .diamond-eyebrow {
+                color: var(--diamond-gold);
+            }
+
+            /* GALLERY */
+
+            .diamond-gallery-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                grid-auto-rows: 210px;
+                gap: 15px;
+                margin-top: 45px;
+            }
+
+            .diamond-gallery-item {
+                overflow: hidden;
+            }
+
+            .diamond-gallery-item:first-child {
+                grid-column: span 2;
+                grid-row: span 2;
+            }
+
+            .diamond-gallery-item img {
+                height: 100%;
+                transition: transform .5s;
+            }
+
+            .diamond-gallery-item:hover img {
+                transform: scale(1.06);
+            }
+
+            /* CONTACT */
+
+            .diamond-contact {
+                background: var(--diamond-cream);
+            }
+
+            .diamond-contact-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 55px;
+                align-items: center;
+            }
+
+            .diamond-contact-details {
+                margin-top: 30px;
+            }
+
+            .diamond-contact-item {
+                margin-bottom: 22px;
+            }
+
+            .diamond-contact-item strong {
+                display: block;
+                color: var(--diamond-dark);
+                margin-bottom: 5px;
+            }
+
+            .diamond-contact-item span {
+                color: #716969;
+                font-size: 14px;
+            }
+
+            .diamond-contact-image {
+                height: 430px;
+            }
+
+            .diamond-contact-image img {
+                height: 100%;
+            }
+
+            /* FOOTER */
+
+            .diamond-footer {
+                background: var(--diamond-dark);
+                color: white;
+                padding: 55px 0 25px;
+            }
+
+            .diamond-footer-inner {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                gap: 35px;
+                padding-bottom: 35px;
+            }
+
+            .diamond-footer-logo img {
+                width: 65px;
+                height: 65px;
+                object-fit: contain;
+            }
+
+            .diamond-footer p {
+                color: #c9bebe;
+                font-size: 13px;
+                max-width: 330px;
+                margin-top: 18px;
+            }
+
+            .diamond-footer h4 {
+                color: var(--diamond-gold);
+                margin-bottom: 15px;
+            }
+
+            .diamond-footer-links {
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+                font-size: 13px;
+                color: #ded6d6;
+            }
+
+            .diamond-footer-links a:hover {
+                color: var(--diamond-gold);
+            }
+
+            .diamond-footer-bottom {
+                border-top: 1px solid rgba(255,255,255,.15);
+                padding-top: 20px;
+                text-align: center;
+                color: #b9adad;
+                font-size: 12px;
+            }
+
+            /* RESPONSIVE DESIGN */
+
+            @media (max-width: 900px) {
+                .diamond-navigation {
+                    gap: 15px;
+                }
+
+                .diamond-navigation a {
+                    font-size: 12px;
+                }
+
+                .diamond-intro-grid,
+                .diamond-experience-grid,
+                .diamond-contact-grid {
+                    gap: 35px;
+                }
+
+                .diamond-room-grid,
+                .diamond-facilities-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+            }
+
+            @media (max-width: 700px) {
+                .diamond-section {
+                    padding: 70px 0;
+                }
+
+                .diamond-header-inner {
+                    min-height: 75px;
+                }
+
+                .diamond-logo img {
+                    width: 50px;
+                    height: 50px;
+                }
+
+                .diamond-menu-toggle {
+                    display: block;
+                }
+
+                .diamond-navigation {
+                    display: none;
+                    position: absolute;
+                    top: 75px;
+                    left: 0;
+                    width: 100%;
+                    background: white;
+                    padding: 25px 5%;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 20px;
+                    box-shadow: 0 10px 20px rgba(0,0,0,.08);
+                }
+
+                .diamond-navigation.active {
+                    display: flex;
+                }
+
+                .diamond-navigation a {
+                    font-size: 14px;
+                }
+
+                .diamond-hero {
+                    min-height: 570px;
+                    background-position: center;
+                }
+
+                .diamond-hero-content {
+                    padding: 80px 0;
+                }
+
+                .diamond-hero h1 {
+                    font-size: 48px;
+                }
+
+                .diamond-hero p {
+                    font-size: 15px;
+                }
+
+                .diamond-intro-grid,
+                .diamond-experience-grid,
+                .diamond-contact-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .diamond-intro-image {
+                    height: 350px;
+                }
+
+                .diamond-room-grid,
+                .diamond-facilities-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .diamond-room-card img {
+                    height: 250px;
+                }
+
+                .diamond-facility-card {
+                    height: 300px;
+                }
+
+                .diamond-experience-image,
+                .diamond-contact-image {
+                    height: 330px;
+                }
+
+                .diamond-gallery-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    grid-auto-rows: 150px;
+                    gap: 10px;
+                }
+
+                .diamond-footer-inner {
+                    flex-direction: column;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- HEADER -->
+        <header class="diamond-header">
+            <div class="diamond-container diamond-header-inner">
+
+                <a href="index.html" class="diamond-logo">
+                    <img src="images/immaculate-logo.jpg" alt="Immaculate Hotels Logo">
+                </a>
+
+                <button class="diamond-menu-toggle" id="diamondMenuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    ☰
+                </button>
+
+                <nav class="diamond-navigation" id="diamondNavigation">
+                    <a href="#about">About</a>
+                    <a href="#rooms">Accommodation</a>
+                    <a href="#facilities">Facilities</a>
+                    <a href="#experience">Experiences</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact" class="diamond-nav-cta">Contact Us</a>
+                </nav>
+
+            </div>
+        </header>
+
+
+        <!-- HERO -->
+        <section class="diamond-hero">
+            <div class="diamond-container">
+                <div class="diamond-hero-content">
+
+                    <div class="diamond-eyebrow">Welcome to Immaculate Diamond</div>
+
+                    <h1>A Stay Worth Remembering.</h1>
+
+                    <p>
+                        Discover a hospitality experience designed around comfort,
+                        thoughtful details and the pleasure of feeling at home.
+                    </p>
+
+                    <a href="#contact" class="diamond-btn">Discover Diamond</a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="diamond-section" id="about">
+            <div class="diamond-container diamond-intro-grid">
+
+                <div class="diamond-intro-image">
+                    <img src="images\diamond front view.jpg" alt="Immaculate Diamond property">
+                </div>
+
+                <div class="diamond-intro-content">
+                    <div class="diamond-eyebrow">The Diamond Experience</div>
+
+                    <h2 class="diamond-heading">
+                        Hospitality That Makes Every Moment Matter.
+                    </h2>
+
+                    <p>
+                        At Immaculate Diamond, we believe a memorable stay is about
+                        more than simply having a place to sleep. It is about the
+                        atmosphere, the comfort and the little details that make
+                        every visit worthwhile.
+                    </p>
+
+                    <p>
+                        Whether you are visiting for business, taking a break or
+                        spending time with loved ones, discover a space where
+                        hospitality meets thoughtful comfort.
+                    </p>
+
+                    <a href="#rooms" class="diamond-btn">Explore Our Accommodation</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ACCOMMODATION -->
+        <section class="diamond-section diamond-rooms" id="rooms">
+            <div class="diamond-container">
+
+                <div class="diamond-section-heading">
+                    <div class="diamond-eyebrow">Stay With Us</div>
+                    <h2 class="diamond-heading">Find Your Perfect Stay</h2>
+                    <p class="diamond-description">
+                        Explore accommodation designed to give you a comfortable
+                        and relaxing place to unwind.
+                    </p>
+                </div>
+
+                <div class="diamond-room-grid">
+
+                    <article class="diamond-room-card">
+                        <div class="diamond-room-image">
+                            <img src="images\diamond sitting room.jpg" alt="Diamond accommodation option one">
+                        </div>
+                        <div class="diamond-room-content">
+                            <h3>Room Category One</h3>
+                            <p>
+                                Replace this description with the details and
+                                benefits of this room category.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diamond-room-card">
+                        <div class="diamond-room-image">
+                            <img src="images\room-supplied.jpg" alt="Diamond accommodation option two">
+                        </div>
+                        <div class="diamond-room-content">
+                            <h3>Room Category Two</h3>
+                            <p>
+                                Replace this description with the details and
+                                benefits of this room category.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diamond-room-card">
+                        <div class="diamond-room-image">
+                            <img src="images\Senatorial SR.jpg" alt="Diamond accommodation option three">
+                        </div>
+                        <div class="diamond-room-content">
+                            <h3>Room Category Three</h3>
+                            <p>
+                                Replace this description with the details and
+                                benefits of this room category.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FACILITIES -->
+        <section class="diamond-section" id="facilities">
+            <div class="diamond-container">
+
+                <div class="diamond-section-heading">
+                    <div class="diamond-eyebrow">More To Enjoy</div>
+                    <h2 class="diamond-heading">The Little Extras That Matter</h2>
+                    <p class="diamond-description">
+                        Discover the facilities and services available at
+                        Immaculate Diamond.
+                    </p>
+                </div>
+
+                <div class="diamond-facilities-grid">
+
+                    <div class="diamond-facility-card">
+                        <img src="images\pool bar.jpeg" alt="Diamond facility one">
+                        <h3 class="diamond-facility-title">Facility One</h3>
+                    </div>
+
+                    <div class="diamond-facility-card">
+                        <img src="images\diamond lounge 1.jpg" alt="Diamond facility two">
+                        <h3 class="diamond-facility-title">Facility Two</h3>
+                    </div>
+
+                    <div class="diamond-facility-card">
+                        <img src="images\diamond gym 2.jpg" alt="Diamond facility three">
+                        <h3 class="diamond-facility-title">Facility Three</h3>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCES -->
+        <section class="diamond-section diamond-experience" id="experience">
+            <div class="diamond-container diamond-experience-grid">
+
+                <div class="diamond-experience-image">
+                    <img src="images\diamond dining.jpg" alt="Experience at Immaculate Diamond">
+                </div>
+
+                <div>
+                    <div class="diamond-eyebrow">Make It Memorable</div>
+
+                    <h2 class="diamond-heading">
+                        More Than a Stay. An Experience.
+                    </h2>
+
+                    <p class="diamond-description">
+                        From the moment you arrive to the moment you leave,
+                        discover a hospitality experience shaped around the
+                        things that make a visit special.
+                    </p>
+
+                    <a href="#contact" class="diamond-btn">Make An Enquiry</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="diamond-section" id="gallery">
+            <div class="diamond-container">
+
+                <div class="diamond-section-heading">
+                    <div class="diamond-eyebrow">A Closer Look</div>
+                    <h2 class="diamond-heading">Explore Immaculate Diamond</h2>
+                    <p class="diamond-description">
+                        Take a look around and discover what awaits you.
+                    </p>
+                </div>
+
+                <div class="diamond-gallery-grid">
+
+                    <div class="diamond-gallery-item">
+                        <img src="images\diamond lounge 1.jpg" alt="Immaculate Diamond gallery image one">
+                    </div>
+
+                    <div class="diamond-gallery-item">
+                        <img src="images\diamond gym 2.jpg" alt="Immaculate Diamond gallery image two">
+                    </div>
+
+                    <div class="diamond-gallery-item">
+                        <img src="images\diamond sitting room.jpg" alt="Immaculate Diamond gallery image three">
+                    </div>
+
+                    <div class="diamond-gallery-item">
+                        <img src="images\diamond swimming pool.jpg" alt="Immaculate Diamond gallery image four">
+                    </div>
+
+                    <div class="diamond-gallery-item">
+                        <img src="images\pool bar.jpeg" alt="Immaculate Diamond gallery image five">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="diamond-section diamond-contact" id="contact">
+            <div class="diamond-container diamond-contact-grid">
+
+                <div>
+                    <div class="diamond-eyebrow">We Look Forward To Welcoming You</div>
+
+                    <h2 class="diamond-heading">
+                        Your Next Stay Starts Here.
+                    </h2>
+
+                    <p class="diamond-description">
+                        Have a question or ready to make a reservation?
+                        Get in touch with our team and let us help you plan
+                        your visit.
+                    </p>
+
+                    <div class="diamond-contact-details">
+
+                        <div class="diamond-contact-item">
+                            <strong>Phone / WhatsApp</strong>
+                            <span>08032036061</span>
+                        </div>
+
+                        <div class="diamond-contact-item">
+                            <strong>Location</strong>
+                            <span>No. 24, Lobito Cresecent, Wuse 2, Abuja, Nigeria</span>
+                        </div>
+
+                    </div>
+
+                    <a href="https://wa.me/2348032036061?text=Hello%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Immaculate%20Diamond."
+                    target="_blank" rel="noopener noreferrer" class="diamond-btn">
+                        Chat With Us
+                    </a>
+                </div>
+
+                <div class="diamond-contact-image">
+                    <img src="images\diamond front view.jpg" alt="Immaculate Diamond">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="diamond-footer">
+            <div class="diamond-container">
+
+                <div class="diamond-footer-inner">
+
+                    <div>
+                        <a href="index.html" class="diamond-footer-logo">
+                            <img src="images/immaculate-logo.jpg" alt="Immaculate Hotels Logo">
+                        </a>
+
+                        <p>
+                            Immaculate Diamond is part of the Immaculate Hotels
+                            hospitality collection.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Explore</h4>
+                        <div class="diamond-footer-links">
+                            <a href="#about">About Us</a>
+                            <a href="#rooms">Accommodation</a>
+                            <a href="#facilities">Facilities</a>
+                            <a href="#gallery">Gallery</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4>Get In Touch</h4>
+                        <div class="diamond-footer-links">
+                            <a href="tel:+2348032036061">08032036061</a>
+                            <a href="https://wa.me/2348032036061">WhatsApp Us</a>
+                            <a href="#contact">Make An Enquiry</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="diamond-footer-bottom">
+                    &copy; <span id="diamondYear"></span> Immaculate Hotels.
+                    All Rights Reserved.
+                </div>
+
+            </div>
+        </footer>
+
+
+        <script>
+            const diamondMenuToggle = document.getElementById("diamondMenuToggle");
+            const diamondNavigation = document.getElementById("diamondNavigation");
+
+            diamondMenuToggle.addEventListener("click", function () {
+                diamondNavigation.classList.toggle("active");
+
+                const isOpen = diamondNavigation.classList.contains("active");
+
+                diamondMenuToggle.setAttribute("aria-expanded", isOpen);
+                diamondMenuToggle.innerHTML = isOpen ? "&times;" : "☰";
+            });
+
+            document.querySelectorAll(".diamond-navigation a").forEach(link => {
+                link.addEventListener("click", function () {
+                    diamondNavigation.classList.remove("active");
+                    diamondMenuToggle.setAttribute("aria-expanded", "false");
+                    diamondMenuToggle.innerHTML = "☰";
+                });
+            });
+
+            document.getElementById("diamondYear").textContent =
+                new Date().getFullYear();
+        </script>
+
+    </body>
+</html>
